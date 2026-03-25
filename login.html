@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>🐍 PyNexora - Login</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/login.css" />
+</head>
+
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar glass" id="sidebar">
+      <button id="toggle-btn">☰</button>
+      <h2 class="logo">🐍 PyNexora</h2>
+
+      <p class="nav-title">Navigation</p>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Learn Python</a></li>
+        <li><a href="roadmap.html">Roadmap</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+      <div class="login-wrapper">
+
+        <div class="login-card glass">
+
+          <h1>Welcome Back 👋</h1>
+          <p class="login-subtext">
+            Continue your Python journey with PyNexora
+          </p>
+
+          <form id="loginForm">
+
+            <div class="input-group">
+              <label>Email</label>
+              <input type="email" placeholder="Enter your email" required />
+            </div>
+
+            <div class="input-group">
+              <label>Password</label>
+              <input type="password" placeholder="Enter your password" required />
+            </div>
+
+            <button type="submit" class="login-btn" onclick="alert('Login Successful!')">
+              🚀 Login
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/nav.js"></script>
+</body>
+
+</html>

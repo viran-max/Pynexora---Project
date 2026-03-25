@@ -1,0 +1,360 @@
+.roadmap-container {
+  max-width: 1100px;
+  margin: auto;
+}
+.title-hero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+.title-hero h1{
+    color:white;
+    transition: 0.7s;
+}
+.title-hero h1:hover{
+    color:rgb(111, 243, 111);
+    transform: scale(1.2);
+}
+.title-roadmap{
+    text-align: center;
+}
+
+/* HERO */
+.roadmap-video {
+  text-align: center;
+  margin-bottom: 50px;
+  padding:40px 0px;
+}
+
+/* video container */
+
+.video-container {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+  aspect-ratio: 16/9;
+}
+
+.video-container iframe {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+}
+
+
+.roadmap-video h1 {
+  font-size: 42px;
+}
+
+.roadmap-hero p {
+  color: #9ca3af;
+}
+
+/* ENTRY */
+.entry-options {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.entry-card {
+  flex: 1;
+  min-width: 250px;
+  padding: 30px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.entry-card:hover {
+  transform: translateY(-8px) scale(1.05);
+}
+
+/* PATH VISUAL */
+.path-visual {
+  display: none;
+  margin-top: 40px;
+}
+
+.path-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.path-box {
+  flex: 1;
+  min-width: 250px;
+  padding: 25px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.path-box:hover {
+  transform: scale(1.05);
+}
+
+/* CORE ROADMAP */
+
+
+.core-roadmap {
+  display: none;
+  margin-top: 40px;
+}
+
+.timeline {
+  padding: 30px;
+}
+
+.timeline .step {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+/* RESET */
+.reset-box {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.reset-box button {
+  padding: 12px 25px;
+  border-radius: 25px;
+  background: red;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.ai-prompt-section , .ai-prompt-section h2{
+  margin-top: 80px;
+  text-align: center;
+  font-size:50px;
+}
+
+.prompt-subtext {
+  color: #9ca3af;
+  margin-bottom: 30px;
+  font-size:20px;
+}
+
+/* Card */
+.prompt-card {
+  max-width: 900px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 20px;
+  position: relative;
+
+  /* glow border */
+  border: 1px solid rgba(127, 176, 105, 0.3);
+  box-shadow: 0 0 20px rgba(127, 176, 105, 0.2);
+}
+
+/* Header */
+.prompt-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* Tag */
+.tag {
+  background: #7fb069;
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+/* Copy Button */
+.copy-btn {
+  padding: 8px 14px;
+  border-radius: 15px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.copy-btn:hover {
+  background: #7fb069;
+  transform: scale(1.05);
+}
+
+.copy-btn.copied {
+  background: #7fb069;
+  transform: scale(1.1);
+  box-shadow: 0 0 10px #7fb069;
+}
+/* learn system */
+.learn-system{
+  text-align: center;
+}
+.learn-system ul, .learn-system li{
+  list-style: none;
+  text-align: center;
+  line-height: 3;
+  font-size:25px; 
+}
+
+/* Prompt Text */
+.prompt-card pre {
+  text-align: left;
+  white-space: pre-wrap;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #e2e8f0;
+
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+/* Scrollbar Styling */
+.prompt-card pre::-webkit-scrollbar {
+  width: 6px;
+}
+
+.prompt-card pre::-webkit-scrollbar-thumb {
+  background: #7fb069;
+  border-radius: 10px;
+}
+
+/* Hover Glow Animation */
+.prompt-card:hover {
+  box-shadow: 0 0 25px rgba(127, 176, 105, 0.5);
+  transform: translateY(-15px);
+}
+
+/* ===== Mindmap Section ===== */
+.mindmap-section {
+  margin-top: 80px;
+  text-align: center;
+}
+
+/* Title */
+.mindmap-title {
+  font-size: 50px;
+  margin-bottom: 10px;
+  color: #e2e8f0;
+}
+
+/* Subtitle */
+.mindmap-subtext {
+  color: #9ca3af;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+/* Wrapper */
+.mindmap-wrapper {
+  position: relative;
+  padding: 20px;
+  border-radius: 20px;
+
+  /* smooth glass depth */
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  /* important */
+  overflow: hidden;
+}
+
+/* 🔥 Mindmap Canvas Fix */
+.markmap {
+  width: 100%;
+  height: 500px;
+  cursor: grab;
+}
+
+/* Drag feel */
+.markmap:active {
+  cursor: grabbing;
+}
+
+/* SVG inside markmap */
+.markmap svg {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Glow effect on hover */
+.mindmap-wrapper:hover {
+  box-shadow: 0 0 25px rgba(127, 176, 105, 0.2);
+}
+
+/* Scroll hint */
+.mindmap-wrapper::after {
+  content: "🖱 Drag to explore";
+  position: absolute;
+  bottom: 10px;
+  right: 15px;
+  font-size: 12px;
+  color: #9ca3af;
+  opacity: 0.7;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .markmap {
+    height: 350px;
+  }
+
+  .mindmap-title {
+    font-size: 25px;
+  }
+}
+
+
+/* ===== CTA SECTION ===== */
+.cta-section {
+  margin-top: 80px;
+  padding: 40px;
+  text-align: center;
+  border-radius: 20px;
+}
+
+.cta-section h2 {
+  font-size: 50px;
+  margin-bottom: 20px;
+  transition:0.7s;
+}
+.cta-section h2:hover{
+  color: #60b539;
+  transform:scale(1.2);
+}
+
+.cta-section p {
+  color: #9ca3af;
+  margin-bottom: 25px;
+}
+
+/* Button */
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  margin-bottom:30px;
+}
+
+.cta-btn {
+  padding: 12px 28px;
+  border-radius: 30px;
+  background: #7fb069;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  background: #60b539;
+}
+
