@@ -183,6 +183,10 @@ body {
   font-size: 22px;
   cursor: pointer;
   margin: 10px;
+  transition: 0.1s ease-in-out;
+}
+#toggle-btn:hover{
+  color:#7fb069;
 }
 
 /* how it works */
@@ -415,14 +419,14 @@ body {
 .footer-links a {
   margin: 0 12px;
   font-size: 22px;
-  color: #7fb069;
+  color: white;
   transition: all 0.3s ease;
-  font-style:none;
+  text-decoration: none;
 }
 
 /* Hover Glow Effect */
 .footer-links a:hover {
-  color: white;
+  color: #7fb069;
   transform: translateY(-5px) scale(1.2);
 
   /* glow */
@@ -438,12 +442,12 @@ body {
 .social-links a {
   margin: 0 10px;
   text-decoration: none;
-  color: #7fb069;
+  color: white;
   transition: 0.3s;
 }
 
 .social-links a:hover{
-  color:white;
+  color:#7fb069;
 }
 
 .social-icons {
