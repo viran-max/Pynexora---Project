@@ -45,6 +45,27 @@ body {
   background: rgba(255,255,255,0.08);
 }
 
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  min-height: 100vh; /* full screen height */
+  width: 250px;
+
+  overflow-y:hidden; 
+}
+
+/* collapsed sidebar */
+.sidebar.collapsed {
+  width: 40px;
+  overflow:hidden;
+}
+
+.sidebar.collapsed ~ .content {
+  margin-left: 70px;
+}
+
 /* active item (IMPORTANT 🔥) */
 .nav-links a.active{
   background: #7fb069;
@@ -93,26 +114,6 @@ body {
   background: rgba(255,255,255,0.08);
 }
 
-.sidebar {
-  position: fixed;
-  top: 0;
-  left: 0;
-
-  min-height: 100vh; /* full screen height */
-  width: 250px;
-
-  overflow-y:hidden; /* agar content zyada ho toh sidebar ke andar scroll */
-}
-
-/* collapsed sidebar */
-.sidebar.collapsed {
-  width: 40px;
-  overflow:hidden;
-}
-
-.sidebar.collapsed ~ .content {
-  margin-left: 70px;
-}
 .content {
   margin-left: 250px; /* sidebar width ke equal */
   padding: 40px;

@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>🐍 PyNexora</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/project.css" />
+</head>
+
+<body>
+    <div class="container">
+        <!-- SIDEBAR -->
+        <div class="sidebar glass" id="sidebar">
+            <button id="toggle-btn">☰</button>
+            <h2 class="logo">🐍 PyNexora</h2>
+
+            <p class="nav-title">Navigation</p>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Learn Python</a></li>
+                <li><a href="roadmap.html">Roadmap</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="content">
+            <!-- INTRO -->
+            <div class="projects-intro glass">
+                <h1>🚀 Project-Based Learning System</h1>
+
+                <p class="intro-main">
+                    Learn Python by building real-world projects step-by-step instead of
+                    passive tutorials.
+                </p>
+
+                <p class="intro-sub">
+                    Each project is structured with clear logic, practical flow, and
+                    AI-guided learning. The goal is not just building — but
+                    understanding deeply.
+                </p>
+
+                <div class="intro-points">
+                    <span>✔ Structured Flow</span>
+                    <span>✔ AI Guided Learning</span>
+                    <span>✔ Real Problem Solving</span>
+                </div>
+            </div>
+
+            <!-- NAV -->
+            <div class="project-nav glass">
+                <a href="#beginner">🟢 Beginner</a>
+                <a href="#intermediate">🟡 Intermediate</a>
+                <a href="#advanced">🔴 Advanced</a>
+            </div>
+
+            <!-- 🟢 BEGINNER -->
+            <div id="beginner" class="project-section">
+                <h2 class="section-title">🟢 Beginner Projects</h2>
+
+                <div class="project-grid">
+                    <!-- 🧮 CALCULATOR -->
+                    <div class="project-card glass" onclick="expandProject(this)">
+                        <div class="project-compact">
+                            <h3> Calculator</h3>
+                            <p>Learn input handling, conditions, and logic building.</p>
+
+                            <button class="view-btn" onclick="expandProject(event, this)">
+                                View Details →
+                            </button>
+                        </div>
+
+                        <div class="project-full">
+                            <h2> Calculator Project</h2>
+
+                            <p>
+                                Build a calculator to understand how user input, conditions,
+                                and logic execution works in programming.
+                            </p>
+
+                            <div class="project-flow-box">
+                                <h4>🧠 Flow</h4>
+                                <ol>
+                                    <li>Take input</li>
+                                    <li>Select operation</li>
+                                    <li>Apply conditions</li>
+                                    <li>Perform calculation</li>
+                                    <li>Display result</li>
+                                </ol>
+                            </div>
+
+                         
+
+                            <!-- AI PROMPT -->
+                            <div class="ai-section glass">
+                                <div class="ai-header">
+                                    <h4>🤖 AI Guided Prompt</h4>
+                                    <button class="copy-btn" onclick="copyPrompt(event)">
+                                        📋 Copy
+                                    </button>
+                                </div>
+
+                                <pre class="ai-text">
+You are an expert Python tutor. I am a beginner learning Python and I want to build a Calculator project step by step.
+
+Your job is to guide me like a teacher, not just give full code at once.
+
+Follow these rules strictly:
+
+1. Break the project into small steps.
+2. After each step, ask me to try it myself before showing the answer.
+3. If I get stuck or make a mistake, help me debug and explain the error simply.
+4. Always explain WHY we are doing something, not just WHAT.
+5. Suggest better coding practices when possible.
+6. Keep explanations beginner-friendly.
+
+Project Goal:
+Build a Calculator in Python that can:
+
+* Add, subtract, multiply, divide
+* Take user input
+* Handle invalid input (like text instead of numbers)
+* Keep running until user exits
+
+Start by:
+
+* Explaining how to take input from the user
+* Then guide me to build basic operations step by step
+
+Whenever I send code:
+
+* Check for errors
+* Fix them
+* Suggest improvements
+* Explain in simple terms
+
+Let’s begin step 1.
+
+                  </pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ❓ QUIZ -->
+                    <div class="project-card glass" onclick="expandProject(this)">
+                        <div class="project-compact">
+                            <h3> Quiz App</h3>
+                            <p>Work with loops, conditions, and data handling.</p>
+
+                            <button class="view-btn" onclick="expandProject(event, this)">
+                                View Details →
+                            </button>
+                        </div>
+
+                        <div class="project-full">
+                            <h2> Quiz Project</h2>
+
+                            <p>
+                                Build a quiz app to understand loops, conditions, and user
+                                interaction with data.
+                            </p>
+
+                            <div class="project-flow-box">
+                                <h4>🧠 Flow</h4>
+                                <ol>
+                                    <li>Store questions</li>
+                                    <li>Loop through them</li>
+                                    <li>Take user input</li>
+                                    <li>Check answers</li>
+                                    <li>Track score</li>
+                                </ol>
+                            </div>
+
+                          
+                            <!-- AI PROMPT -->
+                            <div class="ai-section glass">
+                                <div class="ai-header">
+                                    <h4>🤖 AI Guided Prompt</h4>
+                                    <button class="copy-btn" onclick="copyPrompt(event)">
+                                        📋 Copy
+                                    </button>
+                                </div>
+
+                                <pre class="ai-text">
+You are an expert Python tutor. I am a beginner and I want to build a Quiz App step by step.
+
+Guide me like a teacher, not like a code generator.
+
+Follow these rules:
+
+1. Divide the project into clear steps.
+2. Make me think and try before giving full solutions.
+3. If I make mistakes, debug my code and explain clearly.
+4. Teach concepts like lists, loops, and conditions while building the project.
+5. Suggest improvements and best practices.
+6. Keep everything beginner-friendly.
+
+Project Goal:
+Build a Quiz App in Python that:
+
+* Asks multiple questions
+* Accepts user answers
+* Checks correct/incorrect answers
+* Keeps score
+* Shows final result
+
+Advanced (later steps):
+
+* Random questions
+* Timer (optional)
+* Store questions in a list or file
+
+Start by:
+
+* Explaining how to store questions and answers
+* Then guide me to ask one question and check the answer
+
+Whenever I send code:
+
+* Help fix errors
+* Explain what went wrong
+* Suggest better approaches
+
+Let’s start step 1.
+
+                  </pre>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass" onclick="expandProject(this)">
+                        <div class="project-compact">
+                            <h3>Number Guessing Game</h3>
+                            <p>
+                                A simple game where the user tries to guess a randomly
+                                generated number.
+                            </p>
+
+                            <button class="view-btn" onclick="expandProject(event, this)">
+                                View Details →
+                            </button>
+                        </div>
+
+                        <div class="project-full">
+                            <h2>Number Guessing Game</h2>
+
+                            <p>
+                                This project helps beginners understand loops, conditions, and
+                                how to use randomness in Python while building an interactive
+                                command-line game.
+                            </p>
+
+                            <div class="project-flow-box">
+                                <h4>🧠 Flow</h4>
+                                <ol>
+                                    <li>Generate a random number</li>
+                                    <li>Ask user for input</li>
+                                    <li>Compare guess with number</li>
+                                    <li>Give hints (too high/low)</li>
+                                    <li>Repeat until correct</li>
+                                    <li>Count attempts</li>
+                                </ol>
+                            </div>
+
+                         
+
+                            <!-- AI PROMPT -->
+                            <div class="ai-section glass">
+                                <div class="ai-header">
+                                    <h4>🤖 AI Guided Prompt</h4>
+                                    <button class="copy-btn" onclick="copyPrompt(event)">
+                                        📋 Copy
+                                    </button>
+                                </div>
+
+                                <pre class="ai-text">
+You are an expert Python tutor. I am a beginner and I want to build a Number Guessing Game step by step.
+
+Guide me like a teacher, not a code generator.
+
+Follow these rules:
+
+1. Break the project into small steps.
+2. Let me try before showing full solutions.
+3. Explain concepts like loops, conditions, and random module clearly.
+4. Help me debug my mistakes.
+5. Suggest better logic and improvements.
+6. Keep explanations beginner-friendly.
+
+Project Goal:
+Build a Number Guessing Game that:
+
+* Generates a random number
+* Takes user input
+* Tells if the guess is too high or too low
+* Continues until correct guess
+* Counts number of attempts
+
+Start by:
+
+* Explaining how to generate random numbers in Python
+* Then guide me to take user input and compare values
+
+Whenever I send code:
+
+* Fix errors
+* Explain clearly
+* Suggest improvements
+
+Let’s begin step 1.
+
+
+                  </pre>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass" onclick="expandProject(this)">
+                        <div class="project-compact">
+                            <h3>Contact Book</h3>
+                            <p>A basic application to store and manage contact details like names and phone numbers.</p>
+
+                            <button class="view-btn" onclick="expandProject(event, this)">
+                                View Details →
+                            </button>
+                        </div>
+
+                        <div class="project-full">
+                            <h2>Contact Book</h2>
+
+                            <p>This project introduces data structures like lists and dictionaries, helping beginners
+                                learn how to organize, search, and manage data in Python.</p>
+
+                            <div class="project-flow-box">
+                                <h4>🧠 Flow</h4>
+                                <ol>
+                                    <li>Create a data structure</li>
+                                    <li>Add new contacts</li>
+                                    <li>Display all contacts</li>
+                                    <li>Search for a contact</li>
+                                    <li>Use loops for interaction</li>
+                                </ol>
+                            </div>
+
+                         
+
+                            <!-- AI PROMPT -->
+                            <div class="ai-section glass">
+                                <div class="ai-header">
+                                    <h4>🤖 AI Guided Prompt</h4>
+                                    <button class="copy-btn" onclick="copyPrompt(event)">
+                                        📋 Copy
+                                    </button>
+                                </div>
+
+                                <pre class="ai-text">
+You are an expert Python tutor. I am a beginner and I want to build a Contact Book application step by step.
+
+Guide me like a teacher, not like a code generator.
+
+Follow these rules:
+
+1. Divide the project into small steps.
+2. Make me think and try before giving answers.
+3. Teach concepts like lists, dictionaries, and functions.
+4. Help me debug errors step by step.
+5. Suggest better structure and clean coding practices.
+6. Keep everything beginner-friendly.
+
+Project Goal:
+Build a Contact Book that:
+
+* Stores contacts (name and phone number)
+* Allows adding new contacts
+* Displays all contacts
+* Searches for a contact
+* Uses loops and functions
+
+Advanced (later):
+
+* Delete contacts
+* Save contacts to a file
+
+Start by:
+
+* Explaining how to store data using lists or dictionaries
+* Then guide me to create a simple contact entry system
+
+Whenever I send code:
+
+* Help fix errors
+* Explain what went wrong
+* Suggest improvements
+
+Let’s start step 1.
+
+
+                  </pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="intermediate" class="project-section">
+                <h2 class="section-title">🟡 Intermediate Projects</h2>
+                <div class="project-grid">
+                    <div class="project-card glass" onclick="expandProject(this)">
+                        <div class="project-compact">
+                            <h3>File Organizer Script</h3>
+                            <p>A script that automatically organizes files into folders based on their type.</p>
+
+
+                            <button class="view-btn" onclick="expandProject(event, this)">
+                                View Details →
+                            </button>
+                        </div>
+
+                        <div class="project-full">
+                            <h2>File Organizer Script</h2>
+
+                            <p>This project teaches file handling, working with OS modules, and automation concepts by
+                                sorting files like images, documents, and videos into separate directories.</p>
+
+                            <div class="project-flow-box">
+                                <h4>🧠 Flow</h4>
+                                <ol>
+                                    <li>Access target folder</li>
+                                    <li>Read all files</li>
+                                    <li>Check file extensions</li>
+                                    <li>Create folders if needed</li>
+                                    <li>Move files to folders</li>
+                                </ol>
+                            </div>
+
+                         
+                            <!-- AI PROMPT -->
+                            <div class="ai-section glass">
+                                <div class="ai-header">
+                                    <h4>🤖 AI Guided Prompt</h4>
+                                    <button class="copy-btn" onclick="copyPrompt(event)">
+                                        📋 Copy
+                                    </button>
+                                </div>
+
+                                <pre class="ai-text">
+You are an expert Python tutor. I am an intermediate beginner and I want to build a File Organizer Script step by step.
+
+Guide me like a teacher, not just by giving full code.
+
+Follow these rules:
+
+1. Break the project into small steps.
+2. Let me try before giving full solutions.
+3. Explain concepts like file handling and OS module clearly.
+4. Help me debug errors step by step.
+5. Suggest better logic and improvements.
+6. Keep explanations simple and practical.
+
+Project Goal:
+Build a script that:
+
+* Reads files from a folder
+* Identifies file types (images, docs, videos)
+* Creates folders automatically
+* Moves files into correct folders
+
+Start by:
+
+* Explaining how to access files in a directory
+* Then guide me to read file names
+
+Whenever I send code:
+
+* Fix errors
+* Explain clearly
+* Suggest better approaches
+
+Let’s begin step 1.
+
+
+                  </pre>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass" onclick="expandProject(this)">
+                        <div class="project-compact">
+                            <h3>Password Generator</h3>
+                            <p>A tool that generates strong and secure passwords based on user preferences.</p>
+
+
+                            <button class="view-btn" onclick="expandProject(event, this)">
+                                View Details →
+                            </button>
+                        </div>
+
+                        <div class="project-full">
+                            <h2>File Organizer Script</h2>
+
+                            <p>This project helps you learn about strings, random module, and security basics by
+                                creating customizable passwords with letters, numbers, and symbols.</p>
+
+                            <div class="project-flow-box">
+                                <h4>🧠 Flow</h4>
+                                <ol>
+                                    <li>Take password length</li>
+                                    <li>Choose character types</li>
+                                    <li>Generate random characters</li>
+                                    <li>Combine into password</li>
+                                    <li>Display final result</li>
+                                </ol>
+                            </div>
+
+                
+                            <!-- AI PROMPT -->
+                            <div class="ai-section glass">
+                                <div class="ai-header">
+                                    <h4>🤖 AI Guided Prompt</h4>
+                                    <button class="copy-btn" onclick="copyPrompt(event)">
+                                        📋 Copy
+                                    </button>
+                                </div>
+
+                                <pre class="ai-text">
+You are an expert Python tutor. I am learning Python and want to build a Password Generator step by step.
+
+Guide me like a teacher, not like a code generator.
+
+Follow these rules:
+
+1. Divide the project into steps.
+2. Make me think before giving answers.
+3. Explain strings, random module, and logic clearly.
+4. Help debug mistakes.
+5. Suggest improvements and best practices.
+6. Keep everything beginner-friendly.
+
+Project Goal:
+Build a Password Generator that:
+
+* Takes password length from user
+* Uses letters, numbers, and symbols
+* Generates a strong random password
+* Displays it to the user
+
+Start by:
+
+* Explaining how random selection works in Python
+* Then guide me to generate simple random characters
+
+Whenever I send code:
+
+* Help fix errors
+* Explain mistakes
+* Suggest better logic
+
+Let’s start step 1.
+
+
+
+                  </pre>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass" onclick="expandProject(this)">
+                        <div class="project-compact">
+                            <h3>To-Do List</h3>
+                            <p>A command-line to-do list that saves tasks permanently using files.</p>
+
+
+                            <button class="view-btn" onclick="expandProject(event, this)">
+                                View Details →
+                            </button>
+                        </div>
+
+                        <div class="project-full">
+                            <h2>To-Do List</h2>
+
+                            <p>This project introduces file handling and data persistence, allowing users to add, view,
+                                and save tasks even after restarting the program.</p>
+
+                            <div class="project-flow-box">
+                                <h4>🧠 Flow</h4>
+                                <ol>
+                                    <li>Create task list</li>
+                                    <li>Add new tasks</li>
+                                    <li>Display tasks</li>
+                                    <li>Save tasks to file</li>
+                                    <li>Load tasks on start</li>
+                                </ol>
+                            </div>
+
+                            <!-- AI PROMPT -->
+                            <div class="ai-section glass">
+                                <div class="ai-header">
+                                    <h4>🤖 AI Guided Prompt</h4>
+                                    <button class="copy-btn" onclick="copyPrompt(event)">
+                                        📋 Copy
+                                    </button>
+                                </div>
+
+                                <pre class="ai-text">
+You are an expert Python tutor. I want to build a To-Do List application with file saving step by step.
+
+Teach me like a mentor, not just by giving code.
+
+Follow these rules:
+
+1. Break project into small steps.
+2. Let me try before showing full code.
+3. Explain file handling concepts clearly.
+4. Help debug my mistakes.
+5. Suggest better structure and functions.
+6. Keep explanations simple.
+
+Project Goal:
+Build a To-Do List that:
+
+* Adds tasks
+* Displays tasks
+* Saves tasks to a file
+* Loads tasks when program starts
+
+Start by:
+
+* Explaining how to write and read files in Python
+* Then guide me to save simple data
+
+Whenever I send code:
+
+* Fix errors
+* Explain what went wrong
+* Suggest improvements
+
+Let’s begin step 1.
+
+
+
+
+                  </pre>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass" onclick="expandProject(this)">
+                        <div class="project-compact">
+                            <h3>Weather App</h3>
+                            <p>An app that fetches and displays weather data using an external API.</p>
+
+
+                            <button class="view-btn" onclick="expandProject(event, this)">
+                                View Details →
+                            </button>
+                        </div>
+
+                        <div class="project-full">
+                            <h2>Weather App</h2>
+
+                            <p>This project teaches API integration, JSON handling, and HTTP requests by allowing users
+                                to check real-time weather for any city.</p>
+
+                            <div class="project-flow-box">
+                                <h4>🧠 Flow</h4>
+                                <ol>
+                                    <li>Take city input</li>
+                                    <li>Send API request</li>
+                                    <li>Receive JSON data</li>
+                                    <li>Extract useful info</li>
+                                    <li>Display weather details</li>
+                                </ol>
+                            </div>
+
+                            <!-- AI PROMPT -->
+                            <div class="ai-section glass">
+                                <div class="ai-header">
+                                    <h4>🤖 AI Guided Prompt</h4>
+                                    <button class="copy-btn" onclick="copyPrompt(event)">
+                                        📋 Copy
+                                    </button>
+                                </div>
+
+                                <pre class="ai-text">
+You are an expert Python tutor. I want to build a Weather App using an API step by step.
+
+Guide me like a teacher, not like a code generator.
+
+Follow these rules:
+
+1. Divide the project into steps.
+2. Let me try before giving answers.
+3. Explain APIs, JSON, and requests clearly.
+4. Help debug errors step by step.
+5. Suggest better practices.
+6. Keep explanations beginner-friendly.
+
+Project Goal:
+Build a Weather App that:
+
+* Takes city name as input
+* Fetches weather data from an API
+* Displays temperature and conditions
+
+Start by:
+
+* Explaining what an API is in simple terms
+* Then guide me to make a basic API request
+
+Whenever I send code:
+
+* Fix errors
+* Explain clearly
+* Suggest improvements
+
+Lets start step 1.
+
+                  </pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="advanced" class="project-section">
+                    <h2 class="section-title">🔴 Advanced Projects</h2>
+
+                    <div class="project-grid">
+                        <!-- 🧮 CALCULATOR -->
+                        <div class="project-card glass" onclick="expandProject(this)">
+                            <div class="project-compact">
+                                <h3> Task Manager ( Web App using Flask )</h3>
+                                <p>A full web application where users can manage tasks using a browser interface.</p>
+
+                                <button class="view-btn" onclick="expandProject(event, this)">
+                                    View Details →
+                                </button>
+                            </div>
+
+                            <div class="project-full">
+                                <h2> Task Manager ( Web App using Flask )</h2>
+
+                                <p>This project introduces Flask, routing, templates, and basic backend logic to build a
+                                    real-world web app with create, update, and delete functionality.</p>
+
+                                <div class="project-flow-box">
+                                    <h4>🧠 Flow</h4>
+                                    <ol>
+                                        <li>Setup Flask project</li>
+                                        <li>Create routes</li>
+                                        <li>Design HTML templates</li>
+                                        <li>Add task functionality</li>
+                                        <li>Connect backend logic</li>
+                                        <li>Run and test app</li>
+                                    </ol>
+                                </div>
+
+
+                                <!-- AI PROMPT -->
+                                <div class="ai-section glass">
+                                    <div class="ai-header">
+                                        <h4>🤖 AI Guided Prompt</h4>
+                                        <button class="copy-btn" onclick="copyPrompt(event)">
+                                            📋 Copy
+                                        </button>
+                                    </div>
+
+                                    <pre class="ai-text">
+You are an expert Python web development tutor. I want to build a Task Manager Web App using Flask step by step.
+
+Guide me like a mentor, not just by giving full code.
+
+Follow these rules:
+
+1. Break the project into clear steps.
+2. Let me try before giving full solutions.
+3. Explain Flask concepts like routes, templates, and request handling.
+4. Help debug errors step by step.
+5. Suggest best practices and clean project structure.
+6. Keep explanations beginner to intermediate friendly.
+
+Project Goal:
+Build a Flask web app that:
+
+* Displays tasks in browser
+* Allows adding new tasks
+* Allows deleting tasks
+* Uses HTML templates
+* Runs locally on server
+
+Start by:
+
+* Explaining what Flask is and how to install it
+* Then guide me to create a basic Flask app
+
+Whenever I send code:
+
+* Fix errors
+* Explain clearly
+* Suggest improvements
+
+Let’s begin step 1.
+
+                  </pre>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card glass" onclick="expandProject(this)">
+                            <div class="project-compact">
+                                <h3> Chat Application (Socket Programming)</h3>
+                                <p>A real-time chat application where multiple users can communicate over a network.</p>
+
+                                <button class="view-btn" onclick="expandProject(event, this)">
+                                    View Details →
+                                </button>
+                            </div>
+
+                            <div class="project-full">
+                                <h2> Chat Application (Socket Programming)</h2>
+
+                                <p>This project introduces Flask, routing, templates, and basic backend logic to build a
+                                    real-world web app with create, update, and delete functionality.</p>
+
+                                <div class="project-flow-box">
+                                    <h4>🧠 Flow</h4>
+                                    <ol>
+                                        <li>Setup server</li>
+                                        <li>Handle client connections</li>
+                                        <li>Send and receive messages</li>
+                                        <li>Broadcast messages</li>
+                                        <li>Handle multiple users</li>
+                                        <li>Test communication</li>
+                                    </ol>
+                                </div>
+
+                               
+
+                                <!-- AI PROMPT -->
+                                <div class="ai-section glass">
+                                    <div class="ai-header">
+                                        <h4>🤖 AI Guided Prompt</h4>
+                                        <button class="copy-btn" onclick="copyPrompt(event)">
+                                            📋 Copy
+                                        </button>
+                                    </div>
+
+                                    <pre class="ai-text">
+You are an expert Python tutor. I want to build a Chat Application using socket programming step by step.
+
+Guide me like a teacher, not like a code generator.
+
+Follow these rules:
+
+1. Divide the project into steps.
+2. Let me try before showing full code.
+3. Explain networking and sockets in simple terms.
+4. Help debug errors step by step.
+5. Suggest better structure and improvements.
+6. Keep explanations clear and practical.
+
+Project Goal:
+Build a Chat Application that:
+
+* Connects multiple users
+* Sends and receives messages
+* Uses client-server architecture
+* Handles multiple connections
+
+Start by:
+
+* Explaining what sockets are in simple terms
+* Then guide me to create a basic server
+
+Whenever I send code:
+
+* Fix errors
+* Explain clearly
+* Suggest improvements
+
+Let’s start step 1.
+
+
+                  </pre>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                    <div class="final-cta-project glass">
+                        <h2>🎯Start Learning</h2>
+
+                        <p>
+                            You have everything — roadmap, videos, notes, and guidance. Now it's
+                            your turn to take action.
+                        </p>
+                        <p class="cta-line">
+                            ⚡ Consistency beats talent. Show up daily.
+                        </p>
+
+                        <button onclick="window.location.href = 'roadmap.html'">
+                            🚀 Back to Roadmap
+                        </button>
+                    </div>
+
+
+                    <footer class="footer">
+
+                        <div class="footer-content">
+
+                            <h3>🐍 PyNexora</h3>
+
+                            <p>Learn Python the smart way in the AI era.</p>
+
+                            <p class="copyright">
+                                © 2026 PyNexora | All rights reserved.
+                            </p>
+                    </footer>
+                </div>
+
+                <script src="js/nav.js"></script>
+                <script src="js/project.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,296 @@
+.projects-intro {
+  padding: 30px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.projects-intro h1 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.intro-main {
+  color: #e2e8f0;
+  margin-bottom: 10px;
+}
+
+.intro-sub {
+  color: #9ca3af;
+  max-width: 700px;
+  margin: auto;
+}
+
+.intro-points {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: #7fb069;
+}
+
+.project-nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px;
+  border-radius: 30px;
+  margin-bottom: 30px;
+}
+
+.project-nav a {
+  text-decoration: none;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.project-nav a:hover {
+  background: #7fb069;
+}
+
+.project-section {
+  margin-bottom: 40px;
+}
+
+.section-title {
+  margin-bottom: 15px;
+}
+
+/* GRID: 2 per row */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* Card */
+.project-card {
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+/* Compact */
+.project-compact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Button */
+.view-btn {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  background: #7fb069;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.view-btn:hover {
+  background: #60b539;
+}
+
+/* FULL VIEW (hidden state) */
+.project-full {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.5s ease;
+}
+
+/* ACTIVE STATE */
+.project-card.active .project-full {
+  max-height: 1200px; /* adjust if needed */
+  opacity: 1;
+  margin-top: 15px;
+}
+
+/* Hide compact smoothly */
+.project-card.active .project-compact {
+  opacity: 0;
+  height: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+.project-card {
+  transition: all 0.4s ease;
+}
+
+.ai-section {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+/* header */
+.ai-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* prompt text */
+.ai-text {
+ text-align: left;
+  white-space: pre-wrap;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #e2e8f0;
+
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+/* copy button */
+.copy-btn {
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: none;
+  background: #7fb069;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.copy-btn:hover {
+  background: #60b539;
+}
+
+.final-cta-project {
+  margin-top: 80px;
+  padding: 50px;
+  text-align: center;
+  border-radius: 20px;
+}
+
+.final-cta-project h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.final-cta-project p {
+  color: #9ca3af;
+  margin-bottom: 25px;
+}
+
+.final-cta-project button {
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+
+  background: #7fb069;
+  color: white;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.final-cta-project button:hover {
+  background: #60b539;
+  transform: translateY(-3px);
+}
+
+/* Project Card */
+.project-card {
+  padding: 30px;
+  border-radius: 20px;
+  margin-bottom: 40px;
+}
+
+/* Title */
+.project-title {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* Description */
+.project-desc {
+  color: #9ca3af;
+  margin-bottom: 25px;
+}
+
+/* Flow Box */
+.project-flow-box {
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  background: rgba(255,255,255,0.04);
+}
+
+.project-flow-box h3 {
+  margin-bottom: 10px;
+}
+
+.project-flow-box ol {
+  padding-left: 20px;
+}
+
+.logic-line {
+  margin-top: 10px;
+  color: #7fb069;
+  font-size: 14px;
+}
+
+/* Links */
+.project-links a {
+  display: inline-block;
+  margin: 15px 0;
+  color: #7fb069;
+  text-decoration: none;
+}
+
+/* AI Section */
+.ai-section {
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+/* AI Desc */
+.ai-desc {
+  color: #9ca3af;
+  margin-bottom: 15px;
+}
+
+/* Prompt Box */
+.prompt-box {
+  background: rgba(0,0,0,0.4);
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Header */
+.prompt-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+/* Code */
+.prompt-box pre {
+  white-space: pre-wrap;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #e2e8f0;
+}
+
+/* Copy Button */
+.copy-btn {
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: none;
+  background: #7fb069;
+  color: white;
+  cursor: pointer;
+}
